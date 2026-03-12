@@ -1,0 +1,7 @@
+interface:
+  display_name: "codex-fuckout-history"
+  short_description: "Use the codex history export CLI"
+  default_prompt: "Use $codex-fuckout-history to inspect, export, or rehydrate local Codex CLI sessions."
+
+policy:
+  allow_implicit_invocation: true

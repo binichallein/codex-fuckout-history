@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codex-fuckout-history"
+version = "0.1.0"
+description = "Export and rehydrate local Codex CLI session history."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+  { name = "binichallein", email = "2928210292@qq.com" },
+]
+license = { text = "MIT" }
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "License :: OSI Approved :: MIT License",
+  "Environment :: Console",
+]
+
+[project.scripts]
+codex-fuckout-history = "codex_fuckout_history.cli:run"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+codex_fuckout_history = [
+  "skill_bundle/*/SKILL.md",
+  "skill_bundle/*/agents/*.yaml",
+]
